@@ -63,8 +63,6 @@ global-ads-performance-analytics/
 │   └── ads_predictions_for_bi.csv
 ├── notebooks/
 │   └── global_ads_eda_stats_prediction.ipynb
-├── scripts/
-│   └── pipeline_or_analysis.py
 ├── visuals/
 │   ├── dashboard_1_funnel_overview.png
 │   └── dashboard_2_predictions_budget.png
