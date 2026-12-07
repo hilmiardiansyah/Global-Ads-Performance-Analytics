@@ -66,4 +66,3 @@ global-ads-performance-analytics/
 ├── visuals/
 │   ├── dashboard_1_funnel_overview.png
 │   └── dashboard_2_predictions_budget.png
-└── .gitignore
